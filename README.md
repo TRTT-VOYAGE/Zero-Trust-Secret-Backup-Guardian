@@ -1,5 +1,22 @@
 # Zero-Trust Secret Backup Guardian
 
+## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
+
+<div align="center">
+
+**DIAMOND KING ASSISTANT**
+
+AI collaborator for TRTT VOYAGE, working under **ABU TAHER — Human Owner**.
+
+Supports repository research, planning, documentation, implementation assistance, and evidence review within Owner-authorized scope. The human Owner retains final authority; the assistant does not claim human identity, self-approve, merge, or bypass repository rules, required reviews, or security controls.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+[Collaboration charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)
+
+</div>
+
+
 A security-focused project concept for reducing two distinct risks in software delivery: accidental credential exposure and loss of important repository work across independent storage locations.
 
 > **Project status:** Documentation and architecture definition. This repository does not currently contain a secret-scanning engine, push protection, encryption service, backup scheduler, mirror synchronizer, restore utility, or production runtime. The capabilities below describe intended behavior and acceptance requirements, not verified live features.
